@@ -6,11 +6,12 @@ A native Android weather application that provides real-time weather data and 24
 
 ## Screenshots
 
-| Home (Day) | Home (Night) | City Search |
-|---|--|---|
-| ![Day view](screenshots/home.jpeg) |  
+![Home](screenshots/home.jpeg)
 
 ---
+
+
+
 
 
 ## Features
