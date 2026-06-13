@@ -14,6 +14,9 @@ A native Android weather application that provides real-time weather data and 24
 
 
 
+
+
+
 ## Features
 
 - **Live weather data** — current temperature, condition, and icon pulled from WeatherAPI.com
@@ -63,7 +66,7 @@ com.noorulaain.weatherapp/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Noor-ulain555/WeatherApp.git
+   git clone https://github.com/Noor-ulain555/Weather-App.git
    ```
 
 2. Open the project in Android Studio.
